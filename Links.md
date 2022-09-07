@@ -6,3 +6,6 @@ https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/Ma
 
 строки
 https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/String
+
+числа
+https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/Number
