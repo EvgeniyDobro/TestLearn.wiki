@@ -3,3 +3,6 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
 на русском
 https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/Math/sqrt
+
+строки
+https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/String
