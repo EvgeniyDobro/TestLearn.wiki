@@ -1,3 +1,7 @@
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith
+редактор
+
 обьекты в js
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
