@@ -1,3 +1,6 @@
+шпаргалка по ГИТ
+https://about.gitlab.com/images/press/git-cheat-sheet.pdf
+
 соглашение по гит
 https://www.conventionalcommits.org/ru/v1.0.0/
 
